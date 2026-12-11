@@ -744,7 +744,7 @@
     .pkg-card.featured .pkg-price { color: var(--white); }
 
     /* Reference prices use existing typography and explicit contrast for readability. */
-    .anchor-price { font-size: 0.85rem; line-height: 1.5; color: #514552; margin: 0.5rem 0; }
+    .anchor-price { font-size: 0.95rem; font-weight: 700; line-height: 1.5; color: #514552; margin: 0.5rem 0; }
     .pkg-card.featured .anchor-price { color: #382138; }
     .price-disclosure { color: #514552; font-size: 0.9rem; line-height: 1.6; margin-top: 1.5rem; }
     .price-disclosure a { color: #73324f; text-decoration: underline; display: inline-block; padding: 0.65rem 0; }
@@ -839,6 +839,7 @@
       margin-bottom: 0.4rem;
     }
     .act-card p { font-size: 0.82rem; color: var(--text-light); }
+    .act-card p.act-price { font-size: 0.95rem; color: var(--text); margin-top: 0.5rem; }
 
     .hours-banner {
       max-width: 520px;
@@ -1311,7 +1312,7 @@
         <div class="pkg-card">
           <div class="pkg-label" data-i18n="pkg.basic.label">Basic paket</div>
           <div class="pkg-price">199 €</div>
-          <p class="anchor-price"><span data-i18n="pricing.anchor">Sidrena cijena (10. 9. 2026.):</span> 199 €</p>
+          <p class="anchor-price"><span data-i18n="pricing.anchor">Bazna cijena (10. 9. 2026.):</span> 199 €</p>
           <div class="pkg-dur" data-i18n="pkg.basic.dur">2 sata · sve uključeno</div>
           <ul class="pkg-list">
             <li data-i18n="pkg.feature.animators">Vodstvo stručnih animatora i odgojitelja</li>
@@ -1322,7 +1323,7 @@
             <li data-i18n="pkg.feature.gifts">Poklon za slavljenika i sve uzvanike</li>
             <li data-i18n="pkg.feature.photos">Profesionalne fotografije</li>
           </ul>
-          <p class="anchor-price"><span data-i18n="pricing.cakeAnchor">Sidrena cijena doplate za tortu (10. 9. 2026.):</span> 25 €</p>
+          <p class="anchor-price"><span data-i18n="pricing.cakeAnchor">Bazna cijena doplate za tortu (10. 9. 2026.):</span> 25 €</p>
           <p style="font-size:0.78rem;color:var(--text-light);margin-top:0.5rem;" data-i18n="pkg.basic.cakeNote">🎂 Torta se može dodati za <strong style="color:var(--pink-deep)">+25 €</strong></p>
           <a href="#kontakt" class="btn-pkg" style="margin-top:1rem;" data-i18n="pkg.btnReserve">Rezerviraj</a>
         </div>
@@ -1331,7 +1332,7 @@
           <div class="pkg-popular">🌟 <span data-i18n="pkg.popular">Najpopularniji</span></div>
           <div class="pkg-label" data-i18n="pkg.simple.label">Simple paket</div>
           <div class="pkg-price">299 €</div>
-          <p class="anchor-price"><span data-i18n="pricing.anchor">Sidrena cijena (10. 9. 2026.):</span> 299 €</p>
+          <p class="anchor-price"><span data-i18n="pricing.anchor">Bazna cijena (10. 9. 2026.):</span> 299 €</p>
           <div class="pkg-dur" data-i18n="pkg.simple.dur">2 sata · sve uključeno</div>
           <ul class="pkg-list">
             <li data-i18n="pkg.feature.animators">Vodstvo stručnih animatora i odgojitelja</li>
@@ -1349,7 +1350,7 @@
         <div class="pkg-card">
           <div class="pkg-label" data-i18n="pkg.premium.label">Premium paket</div>
           <div class="pkg-price">399 €</div>
-          <p class="anchor-price"><span data-i18n="pricing.anchor">Sidrena cijena (10. 9. 2026.):</span> 399 €</p>
+          <p class="anchor-price"><span data-i18n="pricing.anchor">Bazna cijena (10. 9. 2026.):</span> 399 €</p>
           <div class="pkg-dur" data-i18n="pkg.premium.dur">2 sata · tematska proslava</div>
           <ul class="pkg-list">
             <li data-i18n="pkg.feature.animators">Vodstvo stručnih animatora i odgojitelja</li>
@@ -1394,8 +1395,8 @@
 
       </div>
       <div class="price-disclosure">
-        <p data-i18n="pricing.explanation">Sidrena cijena je cijena usluge koja je vrijedila 10. rujna 2026. Sidrena cijena doplate za tortu uz Basic paket iznosi 25 €. Sve navedene cijene izražene su u eurima.</p>
-        <a href="cjenik/Djecja_igraonica_Vlahe_Bukovca_20_Samobor_Zamisli_Zelju_1_20261008_1011.csv" download data-i18n="pricing.download">Preuzmi cjenik usluga (CSV)</a>
+        <p data-i18n="pricing.explanation">Bazna cijena je maloprodajna cijena usluge primijenjena 10. rujna 2026., odnosno na dan uvođenja usluge (Pravilnik o isticanju bazne cijene proizvoda, NN 132/2026). Bazna cijena doplate za tortu uz Basic paket iznosi 25 €. Sve navedene cijene izražene su u eurima.</p>
+        <a href="cjenik/10896725412_Djecja_igraonica_Vlahe_Bukovca_20_Samobor_Zamisli_Zelju_1_USLUGE_1_20261211_1222.csv" download data-i18n="pricing.download">Preuzmi cjenik usluga (CSV)</a> · <a href="cjenik/" data-i18n="pricing.archive">Svi cjenici i arhiva</a>
       </div>
       <p class="pkg-note" data-i18n="packages.note">🎂 Torta se može dodati uz Basic paket za <strong>+25 €</strong> · 🎨 Dostupno još mnogo tema za proslave — <strong>kontaktiraj nas!</strong></p>
     </div>
@@ -1417,6 +1418,7 @@
           <span class="act-emoji">✂️</span>
           <h3 data-i18n="activities.act2.title">Kreativne radionice</h3>
           <p data-i18n="activities.act2.sub">Izrada, smišljanje i istraživanje kroz zabavu</p>
+          <p class="act-price"><strong>2 h · 55 €</strong><br><span data-i18n="pricing.anchor">Bazna cijena (10. 9. 2026.):</span> 55 €</p>
         </div>
       </div>
       <div class="hours-banner">
@@ -1574,9 +1576,9 @@
       <div class="footer-col">
         <h4 data-i18n="footer.packages">Paketi</h4>
         <ul>
-          <li><a href="#paketi">Basic – 199 €<br><small><span data-i18n="pricing.anchor">Sidrena cijena (10. 9. 2026.):</span> 199 €</small></a></li>
-          <li><a href="#paketi">Simple – 299 €<br><small><span data-i18n="pricing.anchor">Sidrena cijena (10. 9. 2026.):</span> 299 €</small></a></li>
-          <li><a href="#paketi">Premium – 399 €<br><small><span data-i18n="pricing.anchor">Sidrena cijena (10. 9. 2026.):</span> 399 €</small></a></li>
+          <li><a href="#paketi">Basic – 199 €<br><small><span data-i18n="pricing.anchor">Bazna cijena (10. 9. 2026.):</span> 199 €</small></a></li>
+          <li><a href="#paketi">Simple – 299 €<br><small><span data-i18n="pricing.anchor">Bazna cijena (10. 9. 2026.):</span> 299 €</small></a></li>
+          <li><a href="#paketi">Premium – 399 €<br><small><span data-i18n="pricing.anchor">Bazna cijena (10. 9. 2026.):</span> 399 €</small></a></li>
           <li><a href="#paketi" data-i18n="footer.princessLink">Princess Party – na upit</a></li>
         </ul>
       </div>
@@ -1618,10 +1620,11 @@
   <script>
   const translations = {
     hr: {
-      'pricing.anchor': 'Sidrena cijena (10. 9. 2026.):',
-      'pricing.cakeAnchor': 'Sidrena cijena doplate za tortu (10. 9. 2026.):',
-      'pricing.explanation': 'Sidrena cijena je cijena usluge koja je vrijedila 10. rujna 2026. Sidrena cijena doplate za tortu uz Basic paket iznosi 25 €. Sve navedene cijene izražene su u eurima.',
+      'pricing.anchor': 'Bazna cijena (10. 9. 2026.):',
+      'pricing.cakeAnchor': 'Bazna cijena doplate za tortu (10. 9. 2026.):',
+      'pricing.explanation': 'Bazna cijena je maloprodajna cijena usluge primijenjena 10. rujna 2026., odnosno na dan uvođenja usluge (Pravilnik o isticanju bazne cijene proizvoda, NN 132/2026). Bazna cijena doplate za tortu uz Basic paket iznosi 25 €. Sve navedene cijene izražene su u eurima.',
       'pricing.download': 'Preuzmi cjenik usluga (CSV)',
+      'pricing.archive': 'Svi cjenici i arhiva',
       'nav.about': 'O nama',
       'nav.services': 'Ponude',
       'nav.packages': 'Paketi',
@@ -1770,10 +1773,11 @@
       'footer.madeWith': '✦ Napravljeno s ljubavlju za sretnu djecu ✦',
     },
     en: {
-      'pricing.anchor': 'Reference price (10 September 2026):',
-      'pricing.cakeAnchor': 'Cake supplement reference price (10 September 2026):',
-      'pricing.explanation': 'The reference price is the price applicable on 10 September 2026. The reference price for the Basic package cake supplement is €25. All prices are in euros.',
+      'pricing.anchor': 'Base price (10 September 2026):',
+      'pricing.cakeAnchor': 'Cake supplement base price (10 September 2026):',
+      'pricing.explanation': 'The base price is the retail price applied on 10 September 2026, or on the day the service was introduced (Croatian Ordinance on displaying base prices, NN 132/2026). The base price for the Basic package cake supplement is €25. All prices are in euros.',
       'pricing.download': 'Download service price list (CSV)',
+      'pricing.archive': 'All price lists and archive',
       'nav.about': 'About us',
       'nav.services': 'Services',
       'nav.packages': 'Packages',
@@ -1922,10 +1926,11 @@
       'footer.madeWith': '✦ Made with love for happy children ✦',
     },
     de: {
-      'pricing.anchor': 'Referenzpreis (10. September 2026):',
-      'pricing.cakeAnchor': 'Referenzpreis für den Tortenzuschlag (10. September 2026):',
-      'pricing.explanation': 'Der Referenzpreis ist der am 10. September 2026 geltende Preis. Der Referenzpreis für den Tortenzuschlag zum Basic-Paket beträgt 25 €. Alle Preise sind in Euro angegeben.',
+      'pricing.anchor': 'Basispreis (10. September 2026):',
+      'pricing.cakeAnchor': 'Basispreis für den Tortenzuschlag (10. September 2026):',
+      'pricing.explanation': 'Der Basispreis ist der am 10. September 2026 bzw. am Tag der Einführung der Leistung angewandte Endpreis (kroatische Verordnung NN 132/2026). Der Basispreis für den Tortenzuschlag zum Basic-Paket beträgt 25 €. Alle Preise sind in Euro angegeben.',
       'pricing.download': 'Preisliste herunterladen (CSV)',
+      'pricing.archive': 'Alle Preislisten und Archiv',
       'nav.about': 'Über uns',
       'nav.services': 'Angebote',
       'nav.packages': 'Pakete',
